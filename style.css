@@ -1,0 +1,92 @@
+* {
+  font-family: comic Sans MS;
+  border: 2px solid black;
+  max-width: 1100px;
+}
+
+.id {
+  padding: 10px;
+  border-bottom: 2px solid black;
+  background-color: yellow;
+  border-top: 2px solid black;
+}
+
+span.class {
+  font-style: italic;
+}
+
+#H {
+  width: 33.33%;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: end;
+  grid-column: 1 / 4;
+  grid-row: 2;
+}
+
+.class > div {
+  width: 2.5%;
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* beginning of letters on the right properties */
+body > div > div:nth-child(2) {
+  display: grid;
+  grid-template-columns: auto auto;
+  justify-content: end;
+  padding: 10px;
+}
+
+body > div > div:nth-child(2) span:first-child {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+body > div > div:nth-child(2) .class {
+  grid-column: 1 / span 2;
+  grid-row: 2;
+  text-align: right;
+}
+
+span.class,
+span {
+  display: flex;
+  justify-content: flex-end;
+  border: none;
+}
+/* end */
+
+/*BEGINNING OF  FF ,GG, EE SECTION */
+
+div.class {
+  display: grid;
+  grid-template-columns: auto auto 1fr;
+  grid-template-rows: 1fr auto;
+  border: 2px solid black;
+}
+
+div.class > span {
+  grid-column: 3;
+  grid-row: 1;
+  text-align: right;
+  padding: 2px 4px;
+  align-self: center;
+}
+
+div.class > div.id {
+  grid-column: 1;
+  grid-row: 1;
+  background-color: yellow;
+  border: 2px solid black;
+  padding: 2px 4px;
+  width: 70%;
+  border-left: black 2px solid;
+}
+
+div#class {
+  border: 2px solid black;
+  width: 3380%;
+  justify-content: start;
+}
+/* END */
